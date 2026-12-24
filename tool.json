@@ -1,16 +1,25 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "claimqueue",
+  "title": "Claim Queue",
+  "description": "Compare Canadian refugee claim intake, finalizations and pending cases by month. Explore protection outcomes by reporting period and country of alleged persecution.",
+  "category": "explorers",
+  "tags": [
+    "IRB",
+    "refugee protection",
+    "claims",
+    "Immigration and Refugee Board",
+    "asylum",
+    "intake",
+    "finalizations",
+    "backlog"
+  ],
+  "icon": "landmark",
+  "url": "/claimqueue/",
+  "source": "https://github.com/jsdyer/claimqueue",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "The Immigration and Refugee Board publishes monthly case volumes and separate year-to-date outcome tables by country of alleged persecution."
   }
 }

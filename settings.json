@@ -1,0 +1,5 @@
+{
+  "volumes": "https://www.irb-cisr.gc.ca/en/statistics/Pages/volume-reports.aspx",
+  "annual": "https://www.irb-cisr.gc.ca/en/statistics/protection/Pages/RPDStat{year}.aspx",
+  "start": 2013
+}
